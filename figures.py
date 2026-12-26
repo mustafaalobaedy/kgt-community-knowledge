@@ -8,6 +8,7 @@ H = os.path.dirname(os.path.abspath(__file__)); L = lambda n: json.load(open(f"{
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.labelsize": 9, "xtick.labelsize": 8.5, "ytick.labelsize": 8.5, "legend.fontsize": 8.5, "text.color": "black", "axes.labelcolor": "black",
     "xtick.color": "black", "ytick.color": "black", "axes.spines.top": False, "axes.spines.right": False, "axes.titlesize": 9.5, "axes.titleweight": "bold", "axes.titlelocation": "left"})
 B, O, G, V, Y, S = "#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#56B4E9"
+os.makedirs(f"{H}/figures", exist_ok=True)
 def out(f, n): f.savefig(f"{H}/figures/fig_{n}.png", dpi=300); f.savefig(f"{H}/figures/fig_{n}.pdf"); plt.close(f)
 
 def eda(R):
