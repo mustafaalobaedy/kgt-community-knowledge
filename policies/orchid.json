@@ -1,0 +1,12 @@
+{"plant": "orchid", "location_degrees": 0.1,
+ "validators": ["taxonomist", "stewardship council"],
+ "blocked_terms": ["cures", "heals", "treats disease"],
+ "categories": {
+  "O1": {"name": "Species and local names", "default": 3, "ceiling": 3},
+  "O2": {"name": "Propagation", "default": 1, "ceiling": 3},
+  "O3": {"name": "Growing media and containers", "default": 3, "ceiling": 3},
+  "O4": {"name": "Care calendar", "default": 3, "ceiling": 3},
+  "O5": {"name": "Pests and remedies for plants", "default": 1, "ceiling": 3},
+  "O6": {"name": "Wild habitat and origin", "default": 0, "ceiling": 0},
+  "O7": {"name": "Cultural meaning", "default": 0, "ceiling": 3},
+  "O8": {"name": "Enterprise practice", "default": 1, "ceiling": 2}}}

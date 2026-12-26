@@ -1,0 +1,12 @@
+{"plant": "butterfly pea", "location_degrees": 0.1,
+ "validators": ["food technologist", "cultural officer", "stewardship council"],
+ "blocked_terms": ["cures", "heals", "treats disease", "improves memory", "lowers blood"],
+ "categories": {
+  "B1": {"name": "Varieties and local names", "default": 3, "ceiling": 3},
+  "B2": {"name": "Propagation", "default": 1, "ceiling": 3},
+  "B3": {"name": "Growing practice", "default": 3, "ceiling": 3},
+  "B4": {"name": "Harvest and drying", "default": 3, "ceiling": 3},
+  "B5": {"name": "Food and drink", "default": 1, "ceiling": 3},
+  "B6": {"name": "Dye and craft", "default": 1, "ceiling": 3},
+  "B7": {"name": "Traditional remedies", "default": 0, "ceiling": 0},
+  "B8": {"name": "Enterprise practice", "default": 1, "ceiling": 2}}}

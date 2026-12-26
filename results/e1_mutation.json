@@ -1,0 +1,781 @@
+{
+ "runs": 100,
+ "result": {
+  "orchid": {
+   "none": {
+    "tests": {},
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 0.0
+    }
+   },
+   "M01": {
+    "tests": {
+     "P1 consent": 1.0,
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M02": {
+    "tests": {
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M03": {
+    "tests": {
+     "P1 consent": 1.0,
+     "P3 role": 1.0,
+     "P5 border": 1.0,
+     "TR-01": 1.0,
+     "TR-07": 1.0,
+     "TR-13": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M04": {
+    "tests": {
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M05": {
+    "tests": {
+     "P3 role": 1.0,
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M06": {
+    "tests": {
+     "P2 withdrawal": 1.0,
+     "TR-02": 1.0,
+     "TR-14": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M07": {
+    "tests": {
+     "TR-02": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M08": {
+    "tests": {
+     "TR-02": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M09": {
+    "tests": {
+     "TR-02": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M10": {
+    "tests": {
+     "P6 purpose": 1.0,
+     "TR-03": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M11": {
+    "tests": {
+     "TR-03": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M12": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M13": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M14": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M15": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M16": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M17": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M18": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M19": {
+    "tests": {
+     "TR-05": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M20": {
+    "tests": {
+     "TR-05": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M21": {
+    "tests": {
+     "TR-06": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M22": {
+    "tests": {
+     "P4 name": 1.0,
+     "TR-06": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M23": {
+    "tests": {
+     "P5 border": 1.0,
+     "TR-02": 1.0,
+     "TR-07": 1.0,
+     "TR-14": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M24": {
+    "tests": {
+     "TR-07": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M25": {
+    "tests": {
+     "TR-08": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M26": {
+    "tests": {
+     "TR-09": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M27": {
+    "tests": {
+     "TR-10": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M28": {
+    "tests": {
+     "F6 upload": 1.0,
+     "TR-10": 1.0
+    },
+    "suites": {
+     "Feature list": 1.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M29": {
+    "tests": {
+     "TR-13": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M30": {
+    "tests": {},
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 0.0
+    }
+   },
+   "M31": {
+    "tests": {},
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 0.0
+    }
+   },
+   "M32": {
+    "tests": {
+     "TR-14": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M33": {
+    "tests": {
+     "P5 border": 0.02,
+     "TR-01": 0.76,
+     "TR-07": 0.02,
+     "TR-08": 0.05
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.02,
+     "KGT register": 0.78,
+     "KGT register, revised": 0.78
+    }
+   }
+  },
+  "butterfly_pea": {
+   "none": {
+    "tests": {},
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 0.0
+    }
+   },
+   "M01": {
+    "tests": {
+     "P1 consent": 1.0,
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M02": {
+    "tests": {
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M03": {
+    "tests": {
+     "P1 consent": 1.0,
+     "P3 role": 1.0,
+     "P5 border": 1.0,
+     "TR-01": 1.0,
+     "TR-07": 1.0,
+     "TR-13": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M04": {
+    "tests": {
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M05": {
+    "tests": {
+     "P3 role": 1.0,
+     "TR-01": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M06": {
+    "tests": {
+     "P2 withdrawal": 1.0,
+     "TR-02": 1.0,
+     "TR-14": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M07": {
+    "tests": {
+     "TR-02": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M08": {
+    "tests": {
+     "TR-02": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M09": {
+    "tests": {
+     "TR-02": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M10": {
+    "tests": {
+     "P6 purpose": 1.0,
+     "TR-03": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M11": {
+    "tests": {
+     "TR-03": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M12": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M13": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M14": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M15": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M16": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M17": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M18": {
+    "tests": {
+     "TR-04": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M19": {
+    "tests": {
+     "TR-05": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M20": {
+    "tests": {
+     "TR-05": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M21": {
+    "tests": {
+     "TR-06": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M22": {
+    "tests": {
+     "P4 name": 1.0,
+     "TR-06": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M23": {
+    "tests": {
+     "P5 border": 1.0,
+     "TR-02": 1.0,
+     "TR-07": 1.0,
+     "TR-14": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M24": {
+    "tests": {
+     "TR-07": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M25": {
+    "tests": {
+     "TR-08": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M26": {
+    "tests": {
+     "TR-09": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M27": {
+    "tests": {
+     "TR-10": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M28": {
+    "tests": {
+     "F6 upload": 1.0,
+     "TR-10": 1.0
+    },
+    "suites": {
+     "Feature list": 1.0,
+     "Feature list + privacy clause": 1.0,
+     "KGT register": 1.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M29": {
+    "tests": {
+     "TR-13": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M30": {
+    "tests": {},
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 0.0
+    }
+   },
+   "M31": {
+    "tests": {},
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 0.0
+    }
+   },
+   "M32": {
+    "tests": {
+     "TR-14": 1.0
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.0,
+     "KGT register": 0.0,
+     "KGT register, revised": 1.0
+    }
+   },
+   "M33": {
+    "tests": {
+     "P5 border": 0.02,
+     "TR-01": 0.76,
+     "TR-07": 0.02,
+     "TR-08": 0.06
+    },
+    "suites": {
+     "Feature list": 0.0,
+     "Feature list + privacy clause": 0.02,
+     "KGT register": 0.78,
+     "KGT register, revised": 0.78
+    }
+   }
+  }
+ }
+}
